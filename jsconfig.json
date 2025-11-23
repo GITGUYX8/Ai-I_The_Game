@@ -1,7 +1,18 @@
 {
   "compilerOptions": {
     "paths": {
-      "@/*": ["./src/*"]
+      "@/*": [
+        "./src/*"
+      ],
+      "@spot-ai/*": [
+        "./src/app/spot-ai/_components/*"
+      ],
+      "@prompt-battle/*": [
+        "./src/app/prompt-battle/_components/*"
+      ],
+      "@puzzle-lab/*": [
+        "./src/app/puzzle-lab/_components/*"
+      ]
     }
   }
 }
