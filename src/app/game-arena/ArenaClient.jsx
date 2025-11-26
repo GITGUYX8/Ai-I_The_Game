@@ -50,9 +50,9 @@ export default function ArenaClient() {
           className="grid grid-cols-1 md:grid-cols-3 gap-8 w-full max-w-6xl"
           aria-label="Arena challenges"
         >
-          <ChallengeCard href="/spot-ai" icon="🎯" title="Spot the AI" description="Decide whether content was created by a human or an AI — quick rounds, immediate feedback." />
-          <ChallengeCard href="/prompt-battle" icon="⚔️" title="Prompt Battle" description="Practice and compete with prompt-writing exercises." />
-          <ChallengeCard href="/puzzle-lab" icon="🧩" title="Puzzle Lab" description="Logic and reasoning puzzles to sharpen your skills." />
+          <ChallengeCard href="https://truth-maze-spotter.vercel.app/" icon="🎯" title="Spot the AI" description="Decide whether content was created by a human or an AI — quick rounds, immediate feedback." />
+          <ChallengeCard href="https://teami.netlify.app/prompt-battle" icon="⚔️" title="Prompt Battle" description="Practice and compete with prompt-writing exercises." />
+          <ChallengeCard href="https://puzzeldue.netlify.app/" icon="🧩" title="Puzzle Lab" description="Logic and reasoning puzzles to sharpen your skills." />
         </section>
       </main>
     </>
